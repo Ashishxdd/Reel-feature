@@ -1,0 +1,2 @@
+file '/Users/mac/Desktop/Antigravity/wa-bot/outputs/norm1.mp4'
+file '/Users/mac/Desktop/Antigravity/wa-bot/outputs/norm2.mp4'

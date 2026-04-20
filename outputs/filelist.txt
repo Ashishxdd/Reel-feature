@@ -1,0 +1,2 @@
+file '/Users/mac/Desktop/Antigravity/outputs/norm1.mp4'
+file '/Users/mac/Desktop/Antigravity/outputs/norm2.mp4'
